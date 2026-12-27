@@ -32,9 +32,10 @@ Unity 编辑器插件：把 **Standard / UTS2 / lilToon / Poiyomi** 四条 VRCha
 
 ## 下载
 
-- **[v2.0.0 发布页](https://github.com/damai-tea/UTS2MaterialConverter/releases/tag/v2.0.0)**
-  - `材质管线转换器_v2.0.0.zip` —— 唯一发布包：`材质管线转换器_v2.0.0.unitypackage` + 15 个 `.cs` 源码 + CHANGELOG + 许可
-  - `材质管线转换器_v2.0.0.unitypackage` —— 只要导入包，双击后点 Import
+- **[v2.0.0 发布页](https://github.com/damai-tea/UTS2MaterialConverter/releases/tag/v2.0.0)**（Release 资产名不支持中文，故用英文名；内容与仓库里的中文名文件逐字节一致）
+  - `MaterialPipelineConverter_v2.0.0.zip` —— 唯一发布包：导入包 + 15 个 `.cs` 源码 + CHANGELOG + 许可
+  - `MaterialPipelineConverter_v2.0.0.unitypackage` —— 只要导入包，双击后点 Import
+- **仓库内取中文名版本**：`dist/材质管线转换器_v2.0.0.zip`（发百度网盘用的就是它）
 - **说明书（强烈建议先看）**：`说明书/材质管线转换器使用说明书.docx`（18 章 + 11 表）、`说明书/使用说明（文字版）.md`
 
 ## 安装
