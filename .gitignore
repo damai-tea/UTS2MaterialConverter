@@ -1,0 +1,11 @@
+# 第三方 shader 与素材：版权原因不入库
+_素材/
+*.shader
+*.unitypackage
+# 本地工具与备份
+.workbuddy/
+.vs/
+Library/
+Temp/
+obj/
+*.log
