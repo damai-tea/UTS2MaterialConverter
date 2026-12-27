@@ -60,6 +60,7 @@ Unity 编辑器插件：把 **Standard / UTS2 / lilToon / Poiyomi** 四条 VRCha
 - `dist/UTS2MaterialConverter_v2.0.0.zip` —— 只要插件，解压后把 `UTS2MaterialConverter/` 放进 `Assets/Editor/`
 - `dist/UTS2材质转换器_v2.0.0_完整包.zip` —— 插件 + 14 篇开发资料 + 安装说明
 - `dist/UTS2MaterialConverter_v2.0.0_纯净版.zip` —— 说明书（docx + md）+ 源码 + 许可，按发布包格式组织
+- `dist/UTS2MaterialConverter_v2.0.0.unitypackage` —— 只要导入包，双击后点 Import
 - `说明书/材质管线转换器使用说明书（独立插件版）.docx` —— 完整说明书，先看这个
 
 ## 当前状态（v2.0.0）
