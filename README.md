@@ -30,6 +30,12 @@ Unity 编辑器插件：把 **Standard / UTS2 / lilToon / Poiyomi** 四条 VRCha
 | 第三方 shader | 本仓库**不含**，需自行安装：UTS2 v2.0.9（Unity-Chan License 2.0）、lilToon 2.x（MIT）、Poiyomi 10.x（官方授权） |
 | VRChat SDK | 不需要 |
 
+## 下载
+
+- **[v2.0.0 发布页](https://github.com/damai-tea/UTS2MaterialConverter/releases/tag/v2.0.0)**
+  - `UTS2MaterialConverter_v2.0.0.zip` —— 只要插件，解压后把 `UTS2MaterialConverter/` 放进 `Assets/Editor/`
+  - `UTS2_v2.0.0_full.zip` —— 插件 + 14 篇开发资料 + 安装说明
+
 ## 安装
 
 1. 装好你要用的第三方 shader（只转 Standard 的话可以不装）
