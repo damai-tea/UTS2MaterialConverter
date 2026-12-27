@@ -35,6 +35,7 @@ Unity 编辑器插件：把 **Standard / UTS2 / lilToon / Poiyomi** 四条 VRCha
 - **[v2.0.0 发布页](https://github.com/damai-tea/UTS2MaterialConverter/releases/tag/v2.0.0)**
   - `UTS2MaterialConverter_v2.0.0.zip` —— 只要插件，解压后把 `UTS2MaterialConverter/` 放进 `Assets/Editor/`
   - `UTS2_v2.0.0_full.zip` —— 插件 + 14 篇开发资料 + 安装说明
+  - `UTS2MaterialConverter_v2.0.0_pure.zip` —— 纯净版发布包：使用说明书（docx + md）+ 源码 + 许可
 
 ## 安装
 
@@ -51,12 +52,15 @@ Unity 编辑器插件：把 **Standard / UTS2 / lilToon / Poiyomi** 四条 VRCha
 |---|---|
 | `UTS2MaterialConverter/` | 插件源码 15 个 `.cs` + README（用法/支持矩阵/已知问题）+ CHANGELOG + LICENSE |
 | `docs/` | 14 篇开发资料：需求定稿、114 项属性总表、Keyword 与变体架构、Standard→UTS2 映射、转换流程与代码骨架、核心纠错、坑清单、测试清单、待决问题、发布注意事项、Base 材质实测对照、设置面板、多管线适配架构 |
-| `dist/` | 发布包：`UTS2MaterialConverter_v2.0.0.zip`（只含插件）、`UTS2材质转换器_v2.0.0_完整包.zip`（插件 + docs + 安装说明） |
+| `说明书/` | 使用说明书：`材质管线转换器使用说明书（独立插件版）.docx`（18 章 + 11 表）、`使用说明（独立插件版）.md`（同内容 Markdown 版） |
+| `dist/` | 发布包：`UTS2MaterialConverter_v2.0.0.zip`（只含插件）、`UTS2材质转换器_v2.0.0_完整包.zip`（插件 + docs + 安装说明）、`UTS2MaterialConverter_v2.0.0_纯净版.zip`（说明书 + 源码 + 许可） |
 
 ## 直接下载
 
 - `dist/UTS2MaterialConverter_v2.0.0.zip` —— 只要插件，解压后把 `UTS2MaterialConverter/` 放进 `Assets/Editor/`
 - `dist/UTS2材质转换器_v2.0.0_完整包.zip` —— 插件 + 14 篇开发资料 + 安装说明
+- `dist/UTS2MaterialConverter_v2.0.0_纯净版.zip` —— 说明书（docx + md）+ 源码 + 许可，按发布包格式组织
+- `说明书/材质管线转换器使用说明书（独立插件版）.docx` —— 完整说明书，先看这个
 
 ## 当前状态（v2.0.0）
 
