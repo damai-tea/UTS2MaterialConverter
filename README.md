@@ -33,9 +33,9 @@ Unity 编辑器插件：把 **Standard / UTS2 / lilToon / Poiyomi** 四条 VRCha
 ## 下载
 
 - **[v2.0.0 发布页](https://github.com/damai-tea/UTS2MaterialConverter/releases/tag/v2.0.0)**
-  - `UTS2MaterialConverter_v2.0.0.zip` —— 只要插件，解压后把 `UTS2MaterialConverter/` 放进 `Assets/Editor/`
-  - `UTS2_v2.0.0_full.zip` —— 插件 + 14 篇开发资料 + 安装说明
-  - `UTS2MaterialConverter_v2.0.0_pure.zip` —— 纯净版发布包：使用说明书（docx + md）+ 源码 + 许可
+  - `材质管线转换器_v2.0.0.zip` —— 唯一发布包：`材质管线转换器_v2.0.0.unitypackage` + 15 个 `.cs` 源码 + CHANGELOG + 许可
+  - `材质管线转换器_v2.0.0.unitypackage` —— 只要导入包，双击后点 Import
+- **说明书（强烈建议先看）**：`说明书/材质管线转换器使用说明书.docx`（18 章 + 11 表）、`说明书/使用说明（文字版）.md`
 
 ## 安装
 
@@ -44,7 +44,7 @@ Unity 编辑器插件：把 **Standard / UTS2 / lilToon / Poiyomi** 四条 VRCha
    - 从 v1.x 升级必须**整目录替换**（v2.0 合并删除了 5 个旧文件，残留会同名类型冲突）
 3. 菜单 `Tools > 材质管线转换器`
 
-也可以直接下 `dist/UTS2MaterialConverter_v2.0.0.zip`（解压后放进 `Assets/Editor/`）。
+也可以直接下 `dist/材质管线转换器_v2.0.0.zip`（解压后双击 unitypackage 导入，或把 `Source/Editor/UTS2MaterialConverter/` 放进 `Assets/Editor/`）。
 
 ## 仓库结构
 
@@ -52,16 +52,14 @@ Unity 编辑器插件：把 **Standard / UTS2 / lilToon / Poiyomi** 四条 VRCha
 |---|---|
 | `UTS2MaterialConverter/` | 插件源码 15 个 `.cs` + README（用法/支持矩阵/已知问题）+ CHANGELOG + LICENSE |
 | `docs/` | 14 篇开发资料：需求定稿、114 项属性总表、Keyword 与变体架构、Standard→UTS2 映射、转换流程与代码骨架、核心纠错、坑清单、测试清单、待决问题、发布注意事项、Base 材质实测对照、设置面板、多管线适配架构 |
-| `说明书/` | 使用说明书：`材质管线转换器使用说明书（独立插件版）.docx`（18 章 + 11 表）、`使用说明（独立插件版）.md`（同内容 Markdown 版） |
-| `dist/` | 发布包：`UTS2MaterialConverter_v2.0.0.zip`（只含插件）、`UTS2材质转换器_v2.0.0_完整包.zip`（插件 + docs + 安装说明）、`UTS2MaterialConverter_v2.0.0_纯净版.zip`（说明书 + 源码 + 许可） |
+| `说明书/` | 使用说明书：`材质管线转换器使用说明书.docx`（18 章 + 11 表）、`使用说明（文字版）.md`（同内容 Markdown 版） |
+| `dist/` | 发布包：`材质管线转换器_v2.0.0.zip`（unitypackage + 源码 + 许可）、`材质管线转换器_v2.0.0.unitypackage`（只要导入包） |
 
 ## 直接下载
 
-- `dist/UTS2MaterialConverter_v2.0.0.zip` —— 只要插件，解压后把 `UTS2MaterialConverter/` 放进 `Assets/Editor/`
-- `dist/UTS2材质转换器_v2.0.0_完整包.zip` —— 插件 + 14 篇开发资料 + 安装说明
-- `dist/UTS2MaterialConverter_v2.0.0_纯净版.zip` —— 说明书（docx + md）+ 源码 + 许可，按发布包格式组织
-- `dist/UTS2MaterialConverter_v2.0.0.unitypackage` —— 只要导入包，双击后点 Import
-- `说明书/材质管线转换器使用说明书（独立插件版）.docx` —— 完整说明书，先看这个
+- `dist/材质管线转换器_v2.0.0.zip` —— 唯一发布包（unitypackage + 源码 + CHANGELOG + 许可）
+- `dist/材质管线转换器_v2.0.0.unitypackage` —— 只要导入包，双击后点 Import
+- `说明书/材质管线转换器使用说明书.docx` —— 完整说明书，先看这个
 
 ## 当前状态（v2.0.0）
 
